@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Sistema de Matriculación v5",
+    "description": "Sistema completo desarrollado en Java para la gestión de alumnos y matrículas académicas utilizando Swing y MySQL.",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400",
+    "link": "https://github.com/ADAMabar/sistemaMatriculacion_v5",
+    "tags": [
+      "Java",
+      "Swing",
+      "MySQL"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Gestor de Ventas y Abonos",
+    "description": "Aplicación web robusta desarrollada con Laravel para el control de inventario, ventas y gestión de abonos de clientes.",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400",
+    "link": "https://github.com/ADAMabar/SsistemaGestorDeventas",
+    "tags": [
+      "PHP",
+      "Laravel",
+      "Fullstack"
+    ]
+  }
+]
